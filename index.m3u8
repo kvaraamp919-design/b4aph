@@ -1,0 +1,4 @@
+#EXTM3U
+
+#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1080×1920
+http://zikou.buzz-4k.xyz/play/live.php?mac=00:1A:79:A7:4F:C2&stream=146125&extension=m3u8
